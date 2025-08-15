@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+.services-tabs {
+  padding: 40px 20px;
+  background: #ffffff;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Tabs */
+.tabs-header {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tabs-header button {
+  padding: 10px 20px;
+  border: 1px solid #0078D7;
+  background: white;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: 500;
+  color: #0078D7;
+  transition: all 0.3s ease;
+}
+
+.tabs-header button:hover {
+  background: #f0f8ff;
+}
+
+.tabs-header button.active {
+  background: linear-gradient(45deg, #0078D7, #28A745);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 120, 215, 0.25);
+}
+
+/* Search Wrapper */
+.search-wrapper {
+  position: relative;
+  max-width: 400px;
+  margin: 0 auto 20px;
+}
+.search-input {
+  width: 100%;
+  padding: 10px 14px 10px 36px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+.search-input:focus {
+  outline: none;
+  border-color: #0078D7;
+  box-shadow: 0 0 6px rgba(0, 120, 215, 0.25);
+}
+.search-icon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: #888;
+}
+
+/* Items List */
+.items-list {
+  max-height: 60vh;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 0 10px;
+  scrollbar-width: thin;
+  scrollbar-color: #0078D7 #f0f0f0;
+}
+.items-list::-webkit-scrollbar {
+  width: 6px;
+}
+.items-list::-webkit-scrollbar-thumb {
+  background: #0078D7;
+  border-radius: 4px;
+}
+.items-list::-webkit-scrollbar-track {
+  background: #f0f0f0;
+}
+
+/* Card Styling */
+.item-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  border: 1px solid #eee;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 150px;
+}
+.item-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+.item-card h3 {
+  margin-bottom: 8px;
+  color: #0078D7;
+  font-weight: 600;
+  font-size: 18px;
+}
+.item-card p {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.4;
+}
+
+/* Empty State */
+.empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 20px;
+  color: #777;
+}
+
+/* Fade-in animation */
+.fade-in {
+  animation: fadeIn 0.3s ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
