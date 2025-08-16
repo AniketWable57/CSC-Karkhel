@@ -2,7 +2,8 @@ const schemesData = [
   {
     id: 1,
     name: "PM Kisan Samman Nidhi",
-    description: "Provides income support of ₹6,000 per year to small and marginal farmer families."
+    description: "Provides income support of ₹6,000 per year to small and marginal farmer families.",
+    requiredDocuments: ['doc1', 'doc2', 'doc5'] // References to documentRequirements IDs
   },
   {
     id: 2,

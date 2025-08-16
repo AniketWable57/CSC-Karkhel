@@ -41,7 +41,11 @@
   position: relative;
   max-width: 400px;
   margin: 0 auto 20px;
+  width: 100%;
+  padding: 0 15px;
+  box-sizing: border-box;
 }
+
 .search-input {
   width: 100%;
   padding: 10px 14px 10px 36px;
@@ -49,21 +53,64 @@
   border-radius: 8px;
   font-size: 14px;
   transition: all 0.3s ease;
+  box-sizing: border-box;
 }
+
 .search-input:focus {
   outline: none;
   border-color: #0078D7;
   box-shadow: 0 0 6px rgba(0, 120, 215, 0.25);
 }
+
 .search-icon {
   position: absolute;
   top: 50%;
-  left: 12px;
+  left: 25px; /* Adjusted for mobile padding */
   transform: translateY(-50%);
   font-size: 14px;
   color: #888;
 }
 
+/* Tablet devices (768px and up) */
+@media (min-width: 768px) {
+  .search-wrapper {
+    padding: 0;
+    margin: 0 auto 25px;
+  }
+  
+  .search-icon {
+    left: 12px; /* Reset to original position for larger screens */
+  }
+  
+  .search-input {
+    padding: 12px 16px 12px 40px;
+    font-size: 15px;
+  }
+}
+
+/* Small mobile devices (480px and below) */
+@media (max-width: 480px) {
+  .search-input {
+    padding: 8px 12px 8px 32px;
+    font-size: 13px;
+  }
+  
+  .search-icon {
+    left: 20px;
+    font-size: 13px;
+  }
+}
+
+/* Very small mobile devices (360px and below) */
+@media (max-width: 360px) {
+  .search-input {
+    padding: 6px 10px 6px 28px;
+  }
+  
+  .search-icon {
+    left: 18px;
+  }
+}
 /* Items List */
 .items-list {
   max-height: 60vh;

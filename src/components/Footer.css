@@ -1,8 +1,8 @@
-/* Modern Minimal Government Theme Footer */
+/* Modern Minimal Government Theme Footer - Responsive */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
 
 .footer {
-  background: #0078D7; /* Government blue */
+  background: #003366; /* Government blue */
   color: white;
   padding: 25px 0;
   text-align: center;
@@ -17,39 +17,105 @@
 
 .footer-links {
   margin-bottom: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 12px; /* Added gap for better mobile spacing */
 }
 
 .footer-links a {
   color: white;
-  margin: 0 12px;
   text-decoration: none;
   font-size: 14px;
   font-weight: 500;
   transition: color 0.3s ease;
-}
-
-.footer-links a:hover {
-  color: #28A745; /* Government green */
+  padding: 4px 0; /* Added padding for better touch targets */
 }
 
 .social-icons {
-  margin-bottom: 10px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px; /* Added gap for better spacing */
 }
 
 .social-icons a {
   color: white;
-  margin: 0 8px;
   font-size: 18px;
   transition: color 0.3s ease, transform 0.2s ease;
-}
-
-.social-icons a:hover {
-  color: #28A745; /* Green on hover */
-  transform: scale(1.1);
+  display: inline-block;
+  width: 36px;
+  height: 36px;
+  line-height: 36px; /* Better touch targets */
 }
 
 .footer p {
   font-size: 12px;
   opacity: 0.85;
-  margin-top: 10px;
+  margin-top: 15px;
+  line-height: 1.5;
+}
+
+/* Tablet Responsiveness (768px and below) */
+@media (max-width: 768px) {
+  .footer {
+    padding: 20px 0;
+  }
+  
+  .footer-links {
+    margin-bottom: 12px;
+  }
+  
+  .footer-links a {
+    font-size: 13px;
+    margin: 0 8px;
+  }
+  
+  .social-icons a {
+    font-size: 16px;
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+  }
+}
+
+/* Mobile Responsiveness (480px and below) */
+@media (max-width: 480px) {
+  .footer {
+    padding: 15px 0;
+  }
+  
+  .footer-container {
+    padding: 0 15px;
+  }
+  
+  .footer-links {
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+  
+  .footer-links a {
+    font-size: 12px;
+    margin: 0;
+    padding: 6px 0;
+  }
+  
+  .social-icons {
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  
+  .social-icons a {
+    font-size: 16px;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+  }
+  
+  .footer p {
+    font-size: 11px;
+    margin-top: 12px;
+  }
 }
